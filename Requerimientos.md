@@ -1,11 +1,11 @@
 ### LISTADO DE REQUERIMIENTOS 
 
 ***
+|Ingeniero de RQ| Usuario Funcional | Revisado | Fecha |
+|-|-|-|-|
+|Elsa Patero|Eldoc Thor|SI|08/26/2026|
 
-Ingeniero de Requerimientos:  **Elsa Patero**  
-Usuario Funcional : **Eldoc Thor**  
-Fecha de los requerimientos : **08/26/2026**  
-Revisado: **SI**
+
 
 | Nro. | Descripción |
 |-|-|
