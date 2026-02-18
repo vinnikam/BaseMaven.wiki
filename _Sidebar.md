@@ -5,6 +5,6 @@
 * [Requerimientos](Requerimientos)
 * [Historias_Usuario](historias_usuario)
 ***
-#### DISÑEO ####
+#### DISEÑO ####
 * [Prototipo](Prototipo)
 ***
